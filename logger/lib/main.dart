@@ -9,10 +9,9 @@ import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
 
 import 'package:sensors_plus/sensors_plus.dart';   
-import 'package:location/location.dart';           
-import 'package:provider/provider.dart';           
+import 'package:location/location.dart';               
 import 'package:just_audio/just_audio.dart';       
-import 'package:permission_handler/permission_handler.dart'; 
+
 void main() {
   runApp(const MyApp());
 }
