@@ -1,0 +1,1 @@
+Hello po sir! Dito ko po pinasa hindi po sa supposed link dahil po nagexpire na raw po nung binuksan ko po ng tuesday pero tanda ko po kasi binuksan ko po yon in lab po and inaccept ko lalagay ko nallang po sa private comment yung screenshot
